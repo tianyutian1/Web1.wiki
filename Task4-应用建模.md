@@ -16,7 +16,7 @@
 
 ##超文本建模
 + 静态  
-![静态](https://github.com/131213web/ProjectTask/blob/master/tasks/task04/h_static.png "MdCharm")
+![静态](https://github.com/tianyutian1/Web1/blob/master/Task4/%B3%AC%CE%C4%B1%BE%BE%B2%CC%AC%BD%A8%C4%A3.PNG?raw=true)
 + 动态  
 ![动态](https://github.com/131213web/ProjectTask/blob/master/tasks/task04/h_dynamic.png "MdCharm")
 
