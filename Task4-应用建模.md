@@ -1,7 +1,7 @@
 #应用建模
 ##功能需求建模
 + 用例图  
-![哈哈](https://github.com/tianyutian1/Web1/blob/master/Task4/%D3%C3%C0%FD%B9%A6%C4%DC%D0%E8%C7%F3.PNG?raw=true)
+![用例图](https://github.com/tianyutian1/Web1/blob/master/Task4/%D3%C3%C0%FD%B9%A6%C4%DC%D0%E8%C7%F3.PNG?raw=true)
 + 活动图   
 ![活动图](https://github.com/tianyutian1/Web1/blob/master/Task4/%D0%C2%CE%C5%BB%EE%B6%AF%CD%BC_%B9%A6%C4%DC%BB%EE%B6%AF.PNG?raw=true)
 
