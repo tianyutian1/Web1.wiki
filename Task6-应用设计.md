@@ -3,8 +3,6 @@
   + 首页新闻分栏：在网页首部，对于未登陆的用户可以根据自己所爱，进入到相应版块。紧接着是当日的日期及天气状况。
 
     ![全局导航](https://github.com/tianyutian1/Web1/blob/master/Task6/1_Navigation.PNG "全局导航")
-
-
   + 用户的注册登录：采用弹出对话框的形式进行操作在用户完成登录操作之后在网页的右上角会显示出用户的用户名，等级等基本信息。若是新用户点击注册则跳转至新的网页进行信息采集。
 
   ![test](https://github.com/tianyutian1/Web1/blob/master/Task6/2_LoginRegister.PNG "sdf")
