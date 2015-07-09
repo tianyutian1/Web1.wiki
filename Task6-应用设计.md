@@ -16,7 +16,7 @@
   + 音乐分类：点击代表音乐分类的图片进入相应的音乐分区，
 
   ![test](https://github.com/tianyutian1/Web1/blob/master/Task6/6_EachOtherNewsWeb.PNG "sdf")
-  + 热门分享推荐：分为三个模块：热门分享新歌、分享热度榜、校园歌手大赛榜
+
 
 
 ## 展示设计
