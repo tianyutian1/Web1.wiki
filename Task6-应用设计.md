@@ -1,21 +1,20 @@
 # web应用设计
 ## 交互设计
-  + 首页新闻分栏：在网页首部，对于未登陆的用户可以根据自己所爱，进入到相应版块。紧接着是当日的日期及天气状况。
+  + 主要板块展示：在网页首部，对于未登陆的用户可以根据自己所爱，进入到相应版块。紧接着是当日的日期及天气状况。
 
     ![全局导航](https://github.com/tianyutian1/Web1/blob/master/Task6/1_Navigation.PNG "全局导航")
-  + 用户的注册登录：采用弹出对话框的形式进行操作在用户完成登录操作之后在网页的右上角会显示出用户的用户名，等级等基本信息。若是新用户点击注册则跳转至新的网页进行信息采集。
+  + 用户的注册登录：用户点击发布新闻，跳转到新的也页面进行登录或注册。
 
   ![test](https://github.com/tianyutian1/Web1/blob/master/Task6/2_LoginRegister.PNG "sdf")
+  + 热点新闻展示：在网页首要位置，当日的热点新闻通过循环切换的方式来展现，用户同时可以通过点击数字下标的形式来选择自己感兴趣的新闻，点击图片跳转到具体展示该新闻的页面。
 
-
-  + 音乐播放器：用户点击播放器播放按钮，进行音乐播放，再点击就暂停播放，同时还有上一首，下一首的两个按键，用户点击就能进行切歌，拖动音乐进度条可以将歌曲时间拖动到你需要的地方。
   ![test](https://github.com/tianyutian1/Web1/blob/master/Task6/3_HomePageJavaScript.PNG "sdf")
-  + 首页图片展示：点击首页上的音乐图片将直接跳转到该音乐版面，用户可以查看详细信息或者进一步操作。
+  + 主要模块展示：此栏展示网站的主要支持的功能。
 
   ![test](https://github.com/tianyutian1/Web1/blob/master/Task6/4_MainlyCatogaries.PNG "sdf")
-  + 音乐推荐：可以按照语种、流派、年代、风格、地域等类别进行推荐。该模块会给出一些当前网站默认的一些推荐，如校园风格、小语种。
+  + 各类热点新闻展示：展示的是各个分类下的最热Top5新闻，点击即可跳转到相应页面。
   ![全局导航](https://github.com/tianyutian1/Web1/blob/master/Task6/5_EachCatoTop5.PNG "音乐推荐")
-  + 音乐分类：点击代表音乐分类的图片进入相应的音乐分区，
+  + 相关网站展示：与本站有定期交互的网站。
 
   ![test](https://github.com/tianyutian1/Web1/blob/master/Task6/6_EachOtherNewsWeb.PNG "sdf")
 
