@@ -17,10 +17,7 @@
 
   ![test](https://github.com/tianyutian1/Web1/blob/master/Task6/6_EachOtherNewsWeb.PNG "sdf")
   + 热门分享推荐：分为三个模块：热门分享新歌、分享热度榜、校园歌手大赛榜
-    ![test](https://github.com/131213web/ProjectTask/blob/master/tasks/task06/rank.png "热门分享榜")
-  + 评价：用户可以通过点击音乐下面的星来表示喜欢这首歌，系统将会根据每首歌的星数来排定歌曲的排行榜
 
-  ![test](https://github.com/131213web/ProjectTask/blob/master/tasks/task06/evaluate.PNG "sdf")
 
 ## 展示设计
 #####主页展示图
