@@ -2,5 +2,5 @@
 
 
 
-![架构](https://github.com/131213web/ProjectTask/blob/master/tasks/task05/arch1.png "arch1")
+![架构](https://github.com/tianyutian1/Web1/blob/master/Task5/Task5___%D3%A6%D3%C3%BC%DC%B9%B9%CD%BC.PNG "arch1")
 
