@@ -35,4 +35,3 @@
 ###### (1).用户未登陆状态
 ![音乐管理模块](https://github.com/tianyutian1/Web1/blob/master/Task6/44_UserUnLogin.png "function")
 ###### (2).用户登陆状态
-![音乐管理模块](https://github.com/tianyutian1/Web1/blob/master/Task6/55_UserLogin.png "function")
