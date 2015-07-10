@@ -56,7 +56,7 @@
 
 支持软件  
 操作系统：windows系列  
-编译程序：VC、HTML5、JavaScript  
+编译程序：HTML5、JavaScript  
 
 接口  
 数据通信协议：TCP/IP    
